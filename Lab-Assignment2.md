@@ -8,3 +8,5 @@ Usecase: I have taken the input usecase as file of employers present in a partic
 
 map reduce diagram:
 ![](https://www.dropbox.com/s/fgovuy0zrc65qru/Lab2%20image.PNG?dl=0)
+
+https://www.dropbox.com/s/fgovuy0zrc65qru/Lab2%20image.PNG?dl=0
