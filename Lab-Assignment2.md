@@ -12,6 +12,7 @@ map reduce diagram:
 https://www.dropbox.com/s/fgovuy0zrc65qru/Lab2%20image.PNG?dl=0
 
 The Output screenshots are:
+
 1. Distinct count of the county of employers in the organization.
 
 https://www.dropbox.com/s/ku3xawajf87nv2r/distinct%20count.png?dl=0
